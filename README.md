@@ -5,7 +5,6 @@ This script processes sales transaction data to calculate total revenue by produ
 
 ## Files
 - `etl_pipeline.py` - The main script (with bugs fixed)
-- `sales_transactions.csv` - The data file
 - `explanation.md` - Details about what I fixed
 - `README.md` - This file
 
